@@ -3,7 +3,7 @@
     "unleaded": 155.2,
     "diesel": 188.1
   },
-  "lastUpdated": "2026-12-01T12:04:30.185524+00:00",
+  "lastUpdated": "2026-12-01T12:32:40.853927+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -899,8 +899,8 @@
       "cached": false,
       "unleaded_updated": "2026-11-30T12:19:00.000Z",
       "diesel_updated": "2026-12-01T10:37:00.000Z",
-      "unleaded_week": 171.9,
-      "diesel_week": 193.9
+      "unleaded_week": 164.9,
+      "diesel_week": 190.9
     },
     {
       "hours": {
@@ -1459,8 +1459,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-01T10:58:11.000Z",
       "diesel_updated": "2026-12-01T10:58:11.000Z",
-      "unleaded_week": 162.9,
-      "diesel_week": 192.9
+      "unleaded_week": 159.9,
+      "diesel_week": 191.9
     },
     {
       "hours": {
@@ -1851,8 +1851,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-01T10:38:00.000Z",
       "diesel_updated": "2026-12-01T10:38:00.000Z",
-      "unleaded_week": 156.9,
-      "diesel_week": 184.9
+      "unleaded_week": 151.9,
+      "diesel_week": 181.9
     },
     {
       "hours": {
@@ -3308,7 +3308,7 @@
       "unleaded_updated": "2026-11-27T12:01:32.000Z",
       "diesel_updated": "2026-11-27T12:01:29.000Z",
       "unleaded_week": 159.9,
-      "diesel_week": 193.9
+      "diesel_week": 191.9
     },
     {
       "hours": {
@@ -4091,8 +4091,8 @@
       "cached": false,
       "unleaded_updated": "2026-11-26T12:07:37.000Z",
       "diesel_updated": "2026-11-26T12:07:37.000Z",
-      "unleaded_week": 158.9,
-      "diesel_week": 188.9
+      "unleaded_week": 156.9,
+      "diesel_week": 187.9
     },
     {
       "hours": {
@@ -4483,8 +4483,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-01T11:18:45.000Z",
       "diesel_updated": "2026-12-01T11:18:57.000Z",
-      "unleaded_week": 156.9,
-      "diesel_week": 189.9
+      "unleaded_week": 155.9,
+      "diesel_week": 188.9
     },
     {
       "hours": {
@@ -4932,7 +4932,7 @@
       "unleaded_updated": "2026-11-27T13:36:11.000Z",
       "diesel_updated": "2026-11-27T13:36:11.000Z",
       "unleaded_week": 156.9,
-      "diesel_week": 186.9
+      "diesel_week": 185.9
     },
     {
       "hours": {
@@ -7507,8 +7507,8 @@
       "cached": false,
       "unleaded_updated": "2026-11-24T12:17:14.000Z",
       "diesel_updated": "2026-11-24T12:17:14.000Z",
-      "unleaded_week": 162.9,
-      "diesel_week": 194.9
+      "unleaded_week": 159.9,
+      "diesel_week": 189.9
     },
     {
       "hours": {
