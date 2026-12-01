@@ -58,8 +58,8 @@
   .view-toggle-btn.active { background: var(--surface-2); color: var(--text); }
   .view-toggle-btn:hover:not(.active) { color: var(--accent); }
   .sort-select { font-family: 'DM Sans', sans-serif; padding: 8px 14px; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 8px; font-size: 13px; cursor: pointer; appearance: none; padding-right: 28px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%238b8fa3' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; }
-  .badge-live { display: flex; align-items: center; gap: 6px; background: var(--green-bg); border: 1px solid rgba(52, 211, 153, 0.2); color: var(--green); font-size: 11px; font-weight: 600; padding: 5px 12px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.05em; }
-  .badge-live .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: pulse 2s infinite; }
+  .badge-live { display: flex; align-items: center; gap: 6px; background: var(--green-bg); border: 1px solid rgba(52, 211, 153, 0.2); color: var(--green); font-size: 12.5px; font-weight: 600; padding: 5px 12px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .badge-live .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
   @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
   .main-layout { display: grid; grid-template-columns: 1fr minmax(0, 420px); height: calc(100vh - 115px); }
   @media (max-width: 900px) { .header-ad { display: none; } .sub-header { padding: 8px 16px; } .main-layout { grid-template-columns: 1fr; height: auto; } #map { min-height: 50vh; } .sidebar { max-width: 100vw; } .station-card { padding: 12px; } .price-value { font-size: 18px; } }
@@ -93,7 +93,7 @@
   .station-card.costco-card:hover { background: rgba(96, 165, 250, 0.1); border-color: rgba(96, 165, 250, 0.35); }
   .costco-name { font-weight: 700; font-size: 14px; color: #60a5fa; line-height: 1.3; }
   .costco-members-tag { display: inline-block; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 4px; background: rgba(96, 165, 250, 0.12); color: #60a5fa; border: 1px solid rgba(96, 165, 250, 0.3); vertical-align: middle; margin-left: 6px; }
-  .costco-sub { font-size: 11px; color: var(--text-muted); margin-top: 4px; line-height: 1.4; }
+  .costco-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 4px; line-height: 1.4; }
   .costco-price { font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 600; color: #60a5fa; line-height: 1; white-space: nowrap; }
   .station-brand { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
   .brand-dot { width: 8px; height: 8px; border-radius: 2px; flex-shrink: 0; }
@@ -104,8 +104,8 @@
   .station-address { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
   .station-price { text-align: right; min-width: 72px; flex-shrink: 0; }
   .price-value { font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 600; line-height: 1; white-space: nowrap; }
-  .price-unit { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
-  .price-diff { font-size: 10px; font-family: 'JetBrains Mono', monospace; margin-top: 2px; opacity: 0.9; }
+  .price-unit { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+  .price-diff { font-size: 12px; font-family: 'JetBrains Mono', monospace; margin-top: 2px; opacity: 0.9; }
   .price-diff.above { color: var(--red); }
   .price-diff.below { color: var(--green); }
   .price-diff.level { color: var(--text-muted); }
@@ -116,18 +116,18 @@
   .tag-cheapest { background: var(--green-bg); color: var(--green); border: 1px solid rgba(52,211,153,0.2); }
   .tag-expensive { background: var(--red-bg); color: var(--red); border: 1px solid rgba(248,113,113,0.15); }
   .colour-key { display: flex; justify-content: center; gap: 16px; padding: 8px 16px; border-bottom: 1px solid var(--border); background: var(--surface-2); flex-wrap: wrap; }
-  .key-item { display: flex; align-items: center; gap: 5px; font-size: 10px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .key-item { display: flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
   .key-dot { width: 8px; height: 8px; border-radius: 50%; }
   .key-green { background: var(--green); }
   .key-amber { background: var(--amber); }
   .key-red { background: var(--red); }
   .sidebar-list-cta { display: block; margin: 8px; padding: 12px 16px; background: rgba(52, 211, 153, 0.08); border: 1px solid rgba(52, 211, 153, 0.2); border-radius: var(--radius); color: var(--green); font-size: 13px; font-weight: 700; text-align: center; text-decoration: none; transition: all 0.2s; letter-spacing: 0.01em; }
   .sidebar-list-cta:hover { background: rgba(52, 211, 153, 0.15); border-color: rgba(52, 211, 153, 0.4); }
-  .footer-note { padding: 12px 16px; border-top: 1px solid var(--border); font-size: 11px; color: var(--text-muted); text-align: center; line-height: 1.5; background: var(--surface); }
+  .footer-note { padding: 12px 16px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--text-muted); text-align: center; line-height: 1.5; background: var(--surface); }
   .footer-note a { color: var(--accent); text-decoration: none; }
   .wider-toggle { width: 100%; padding: 10px 16px; background: rgba(255,255,255,0.02); border: none; border-top: 1px solid var(--border); color: var(--accent); font-size: 12px; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; font-family: 'DM Sans', sans-serif; transition: background 0.2s; }
   .wider-toggle:hover { background: rgba(255,255,255,0.04); }
-  .wider-toggle .arrow { transition: transform 0.2s; font-size: 10px; }
+  .wider-toggle .arrow { transition: transform 0.2s; font-size: 12px; }
   .wider-toggle.open .arrow { transform: rotate(180deg); }
   .wider-stations { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
   .wider-stations.open { max-height: 3000px; }
@@ -137,18 +137,18 @@
   .inline-ad-icon { width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 18px; background: rgba(255,255,255,0.06); }
   .inline-ad-text { flex: 1; min-width: 0; }
   .inline-ad-title { font-size: 12px; font-weight: 600; color: var(--text); line-height: 1.3; }
-  .inline-ad-desc { font-size: 10px; color: var(--text-muted); line-height: 1.4; margin-top: 1px; }
-  .inline-ad-cta { font-size: 10px; font-weight: 600; color: var(--accent); white-space: nowrap; flex-shrink: 0; }
+  .inline-ad-desc { font-size: 12px; color: var(--text-muted); line-height: 1.4; margin-top: 1px; }
+  .inline-ad-cta { font-size: 12px; font-weight: 600; color: var(--accent); white-space: nowrap; flex-shrink: 0; }
   .inline-ad-label { display: block; padding: 2px 16px 0; font-size: 7px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); opacity: 0.6; }
-  .timestamp-fresh { color: var(--green); font-size: 10px; }
-  .timestamp-aging { color: #F59E0B; font-size: 10px; font-weight: 600; }
-  .timestamp-stale { color: var(--text-muted); font-size: 10px; }
+  .timestamp-fresh { color: var(--green); font-size: 12px; }
+  .timestamp-aging { color: #F59E0B; font-size: 12px; font-weight: 600; }
+  .timestamp-stale { color: var(--text-muted); font-size: 12px; }
   @media (max-width: 480px) { .stats-bar { grid-template-columns: repeat(2, 1fr); } .header-controls { gap: 6px; } .view-toggle-btn { padding: 7px 10px; font-size: 12px; } }
   .map-popup { font-family: 'DM Sans', sans-serif; }
   .map-popup .popup-brand { font-weight: 700; font-size: 14px; margin-bottom: 2px; }
   .map-popup .popup-address { font-size: 12px; color: #666; margin-bottom: 6px; }
   .map-popup .popup-price { font-family: 'JetBrains Mono', monospace; font-size: 18px; font-weight: 700; }
-  .map-popup .popup-label { font-size: 11px; color: #888; }
+  .map-popup .popup-label { font-size: 12.5px; color: #888; }
   .leaflet-popup-content-wrapper { border-radius: 10px !important; box-shadow: 0 8px 32px rgba(0,0,0,0.3) !important; }
   .leaflet-popup-content { margin: 10px 14px !important; }
   @media (max-width: 900px) { .leaflet-popup-content-wrapper { min-width: 200px !important; } .map-popup .popup-price { font-size: 22px; } }
@@ -312,7 +312,7 @@ function createMarkerIcon(price, priceClass, isActive, isCheapest, isHighest) {
   const bgColor2 = isCheapest ? 'rgba(52,211,153,0.15)' : isHighest ? 'rgba(248,113,113,0.12)' : isActive ? 'rgba(56,189,248,0.15)' : 'rgba(15,17,23,0.9)';
   const bgColor = bgColor2;
   const size        = isActive ? 52 : 44;
-  const fontSize    = isActive ? 13 : 11;
+  const fontSize    = isActive ? 14 : 12;
   const textColor   = isCheapest ? '#34d399' : isHighest ? '#f87171' : '#e4e6ee';
   return L.divIcon({
     className: 'custom-marker',
@@ -427,6 +427,21 @@ function getStaleState(station) {
   return 'aging';
 }
 
+// 1 Dec 2026: price pins were sitting on top of each other at the default zoom. Where two overlap,
+// the cheaper one (or the station picked) stays and the other is hidden until the map is zoomed in.
+// Every station is still in the list.
+function declutterMarkers() {
+  const kept = [];
+  Object.values(markers).sort((a, b) => a._dsRank - b._dsRank).forEach(m => {
+    const el = m.getElement(); if (!el) return;
+    const pt = map.latLngToContainerPoint(m.getLatLng());
+    const clash = kept.some(k => Math.hypot(k.pt.x - pt.x, k.pt.y - pt.y) < k.r + m._dsR + 2);
+    el.style.display = clash ? 'none' : '';
+    if (!clash) kept.push({ pt: pt, r: m._dsR });
+  });
+}
+map.on('zoomend', declutterMarkers);
+
 function render() {
   if (!stations.length) return;
 
@@ -489,30 +504,33 @@ function render() {
 
     let popupHtml = '<div class="map-popup">';
     if (isNoData) {
-      popupHtml += '<div class="popup-brand">' + station.name + '</div><div class="popup-address">' + station.address + '</div><div style="font-size:12px;color:#E8A838;font-weight:600;margin:8px 0">Not reporting prices</div><div style="font-size:11px;color:#9CA3AF;line-height:1.5">This station has not submitted prices to the GOV.UK Fuel Finder scheme.</div><div style="font-size:10px;color:#888;margin-top:6px">' + station.distance + ' miles from Queensferry</div>';
+      popupHtml += '<div class="popup-brand">' + station.name + '</div><div class="popup-address">' + station.address + '</div><div style="font-size:12px;color:#E8A838;font-weight:600;margin:8px 0">Not reporting prices</div><div style="font-size: 12.5px;color:#9CA3AF;line-height:1.5">This station has not submitted prices to the GOV.UK Fuel Finder scheme.</div><div style="font-size: 12px;color:#888;margin-top:6px">' + station.distance + ' miles from Queensferry</div>';
     } else if (staleState === 'stale') {
       const updDate = fuelDate(station) ? new Date(fuelDate(station)) : null;
       const updDateStr = updDate && !isNaN(updDate.getTime()) ? updDate.toLocaleDateString('en-GB', {day:'numeric',month:'short',year:'numeric'}) : 'unknown';
-      popupHtml += '<div class="popup-brand">' + station.name + '</div><div class="popup-address">' + station.address + '</div><div style="font-size:13px;color:#9CA3AF;font-weight:500;margin:8px 0">Price not current</div><div style="font-size:11px;color:#9CA3AF;line-height:1.5">Last reported ' + updDateStr + '. Check at the pump for the current price.</div><div style="font-size:10px;color:#888;margin-top:6px">' + station.distance + ' miles from Queensferry</div>';
+      popupHtml += '<div class="popup-brand">' + station.name + '</div><div class="popup-address">' + station.address + '</div><div style="font-size:13px;color:#9CA3AF;font-weight:500;margin:8px 0">Price not current</div><div style="font-size: 12.5px;color:#9CA3AF;line-height:1.5">Last reported ' + updDateStr + '. Check at the pump for the current price.</div><div style="font-size: 12px;color:#888;margin-top:6px">' + station.distance + ' miles from Queensferry</div>';
     } else {
       const diff = price - natl;
       const diffStr = diff < -0.5 ? '<span style="color:#16a34a">' + diff.toFixed(1) + 'p vs UK avg</span>' :
                       diff >  0.5 ? '<span style="color:#dc2626">+' + diff.toFixed(1) + 'p vs UK avg</span>' :
                       '<span style="color:#888">approx UK average</span>';
       popupHtml += '<div class="popup-brand">' + station.name + '</div><div class="popup-address">' + station.address + '</div>';
-      if (isCostco(station)) popupHtml += '<div style="font-size:10px;color:#60a5fa;margin:4px 0">Costco membership required</div>';
-      popupHtml += '<div class="popup-price" style="color:' + (isCheapestMarker ? '#16a34a' : '#1e293b') + '">' + price.toFixed(1) + 'p</div><div class="popup-label">' + (currentFuel === 'unleaded' ? 'Unleaded' : 'Diesel') + ' per litre</div><div style="font-size:11px;margin-top:4px;font-family:\'JetBrains Mono\',monospace">' + diffStr + '</div><div style="font-size:10px;color:#888;margin-top:4px">' + station.distance + ' miles from Queensferry</div>' + weekHtml(station, true) + openHtml(station, true);
-      if (staleState === 'fresh') popupHtml += '<div style="font-size:10px;color:#34d399;margin-top:4px">Price changed ' + timeAgo(fuelDate(station)) + '</div>';
+      if (isCostco(station)) popupHtml += '<div style="font-size: 12px;color:#60a5fa;margin:4px 0">Costco membership required</div>';
+      popupHtml += '<div class="popup-price" style="color:' + (isCheapestMarker ? '#16a34a' : '#1e293b') + '">' + price.toFixed(1) + 'p</div><div class="popup-label">' + (currentFuel === 'unleaded' ? 'Unleaded' : 'Diesel') + ' per litre</div><div style="font-size: 12.5px;margin-top:4px;font-family:\'JetBrains Mono\',monospace">' + diffStr + '</div><div style="font-size: 12px;color:#888;margin-top:4px">' + station.distance + ' miles from Queensferry</div>' + weekHtml(station, true) + openHtml(station, true);
+      if (staleState === 'fresh') popupHtml += '<div style="font-size: 12px;color:#34d399;margin-top:4px">Price changed ' + timeAgo(fuelDate(station)) + '</div>';
       else if (staleState === 'aging') {
         const setDateStr = new Date(fuelDate(station)).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
-        popupHtml += '<div style="font-size:10px;color:#F59E0B;margin-top:4px">Price set ' + setDateStr + '</div>';
+        popupHtml += '<div style="font-size: 12px;color:#F59E0B;margin-top:4px">Price set ' + setDateStr + '</div>';
       }
     }
     popupHtml += '</div>';
     marker.bindPopup(popupHtml, { maxWidth: 260, minWidth: 180, closeButton: true });
     marker.on('click', function() { activeStation = station.id; });
+    marker._dsRank = isActive ? -1 : (isNoData || staleState === 'stale') ? 9999 : price;
+    marker._dsR = (isActive ? 52 : isNoData ? 14 : staleState === 'stale' ? 18 : 44) / 2;
     markers[station.id] = marker;
   });
+  declutterMarkers();
 
   const listEl = document.getElementById('stationList');
 
@@ -594,9 +612,9 @@ function render() {
 
     let priceColHtml;
     if (isNoData) {
-      priceColHtml = '<div style="color:#E8A838;font-size:13px;font-weight:600">Not reporting</div><div style="font-size:10px;color:#9CA3AF;margin-top:2px">Last checked: today</div>';
+      priceColHtml = '<div style="color:#E8A838;font-size:13px;font-weight:600">Not reporting</div><div style="font-size: 12px;color:#9CA3AF;margin-top:2px">Last checked: today</div>';
     } else if (staleState === 'stale') {
-      priceColHtml = '<div style="font-size:11px;color:var(--text-muted);line-height:1.5;text-align:right">Price not<br>current</div>';
+      priceColHtml = '<div style="font-size: 12.5px;color:var(--text-muted);line-height:1.5;text-align:right">Price not<br>current</div>';
     } else {
       priceColHtml = '<div class="price-value ' + priceColourClass + '"' + priceStyle + '>' + price.toFixed(1) + '<small style="font-size:12px">p</small></div>';
     }
