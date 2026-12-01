@@ -88,7 +88,7 @@ Promise.all([(window.__e || fetch(DATA_URL, {cache: 'no-cache'}).then(r => r.jso
       <div class="p"><div class="lbl">Cheapest diesel</div><div class="pill" title="${title(d.name)}">${short(d.name)}</div><div class="num">${d.diesel.toFixed(1)}<span>p</span></div><div class="vs ${dc}">${dt}</div>${sd}</div>
     </div>
     ${saving > 0 ? `<div class="save">Filling 50 litres of petrol here saves £${saving.toFixed(2)} on the UK average</div>` : ''}
-    <div class="card-ft"><span>Compare all ${data.stations.length} local stations</span></div>`;
+    <div class="card-ft"><span>Compare all local stations</span></div>`;
   try { parent.postMessage({deesideWidget: 'fuel', height: document.getElementById('w').offsetHeight + 6}, '*'); } catch (e) {}
 }).catch(() => { document.getElementById('body').textContent = 'Prices are unavailable right now.'; });
 </script>
