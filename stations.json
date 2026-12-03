@@ -3,7 +3,7 @@
     "unleaded": 153.8,
     "diesel": 187.1
   },
-  "lastUpdated": "2026-12-03T19:03:02.907466+00:00",
+  "lastUpdated": "2026-12-03T19:32:17.999012+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -3251,8 +3251,8 @@
       "cached": false,
       "unleaded_updated": "2026-11-30T23:27:55.000Z",
       "diesel_updated": "2026-11-30T23:27:55.000Z",
-      "unleaded_week": 159.9,
-      "diesel_week": 191.9
+      "unleaded_week": 158.9,
+      "diesel_week": 189.9
     },
     {
       "hours": {
@@ -3643,7 +3643,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-03T16:50:03.000Z",
       "diesel_updated": "2026-12-01T14:01:36.000Z",
-      "unleaded_week": 157.9,
+      "unleaded_week": 156.9,
       "diesel_week": 191.9
     },
     {
@@ -3755,7 +3755,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-03T16:49:45.000Z",
       "diesel_updated": "2026-11-25T15:16:24.000Z",
-      "unleaded_week": 163.9,
+      "unleaded_week": 159.9,
       "diesel_week": 191.9
     },
     {
@@ -4203,8 +4203,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-03T14:21:24.000Z",
       "diesel_updated": "2026-12-03T14:21:24.000Z",
-      "unleaded_week": 157.9,
-      "diesel_week": 186.9
+      "unleaded_week": 155.9,
+      "diesel_week": 185.9
     },
     {
       "hours": {
@@ -4260,7 +4260,7 @@
       "unleaded_updated": "2026-12-01T15:21:09.000Z",
       "diesel_updated": "2026-11-27T16:43:35.000Z",
       "unleaded_week": 154.9,
-      "diesel_week": 186.9
+      "diesel_week": 185.9
     },
     {
       "hours": {
