@@ -3,7 +3,7 @@
     "unleaded": 153.2,
     "diesel": 186.6
   },
-  "lastUpdated": "2026-12-05T07:02:55.714498+00:00",
+  "lastUpdated": "2026-12-05T07:33:59.639180+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -340,7 +340,7 @@
       "unleaded_updated": "2026-12-05T06:43:27.000Z",
       "diesel_updated": "2026-12-04T06:54:01.000Z",
       "unleaded_week": 152.9,
-      "diesel_week": 184.9
+      "diesel_week": 183.9
     },
     {
       "hours": {
