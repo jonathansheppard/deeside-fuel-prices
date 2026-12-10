@@ -1,9 +1,9 @@
 {
   "nationalAvg": {
-    "unleaded": 151.3,
+    "unleaded": 151.2,
     "diesel": 184.8
   },
-  "lastUpdated": "2026-12-10T10:03:26.673730+00:00",
+  "lastUpdated": "2026-12-10T10:33:12.825757+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -5037,12 +5037,12 @@
       "distance": 17.1,
       "is_supermarket": false,
       "is_motorway": false,
-      "unleaded": 153.9,
-      "diesel": 186.9,
-      "updated": "2026-12-09T08:59:23.000Z",
+      "unleaded": 152.9,
+      "diesel": 185.9,
+      "updated": "2026-12-10T09:59:47.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-09T08:59:23.000Z",
-      "diesel_updated": "2026-12-09T08:59:20.000Z",
+      "unleaded_updated": "2026-12-10T09:59:47.000Z",
+      "diesel_updated": "2026-12-10T09:59:44.000Z",
       "unleaded_week": 156.9,
       "diesel_week": 188.9
     },
