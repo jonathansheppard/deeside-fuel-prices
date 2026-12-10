@@ -1,9 +1,9 @@
 {
   "nationalAvg": {
     "unleaded": 151.1,
-    "diesel": 184.7
+    "diesel": 184.6
   },
-  "lastUpdated": "2026-12-10T15:03:13.197064+00:00",
+  "lastUpdated": "2026-12-10T15:31:57.434401+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -1565,11 +1565,11 @@
       "distance": 16.8,
       "is_supermarket": false,
       "is_motorway": false,
-      "unleaded": 148.9,
+      "unleaded": 146.9,
       "diesel": 181.9,
-      "updated": "2026-12-09T15:23:00.000Z",
+      "updated": "2026-12-10T15:02:40.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-08T15:05:33.000Z",
+      "unleaded_updated": "2026-12-10T15:02:40.000Z",
       "diesel_updated": "2026-12-09T15:23:00.000Z",
       "unleaded_week": 152.9,
       "diesel_week": 184.9
@@ -3469,11 +3469,11 @@
       "distance": 1.1,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 144.7,
+      "unleaded": 143.7,
       "diesel": 183.7,
-      "updated": "2026-12-09T16:27:33.000Z",
+      "updated": "2026-12-10T15:09:24.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-09T16:27:33.000Z",
+      "unleaded_updated": "2026-12-10T15:09:24.000Z",
       "diesel_updated": "2026-12-09T16:27:33.000Z",
       "unleaded_week": 147.7,
       "diesel_week": 185.7
@@ -5093,12 +5093,12 @@
       "distance": 13.5,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 144.7,
-      "diesel": 179.7,
-      "updated": "2026-12-09T16:37:45.000Z",
+      "unleaded": 143.7,
+      "diesel": 178.7,
+      "updated": "2026-12-10T15:17:37.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-09T16:37:45.000Z",
-      "diesel_updated": "2026-12-08T16:41:51.000Z",
+      "unleaded_updated": "2026-12-10T15:17:37.000Z",
+      "diesel_updated": "2026-12-10T15:17:37.000Z",
       "unleaded_week": 147.7,
       "diesel_week": 181.7
     },
@@ -7445,11 +7445,11 @@
       "distance": 16.9,
       "is_supermarket": false,
       "is_motorway": false,
-      "unleaded": 149.9,
+      "unleaded": 147.9,
       "diesel": 182.9,
-      "updated": "2026-12-09T15:28:35.000Z",
+      "updated": "2026-12-10T15:06:11.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-07T15:09:36.000Z",
+      "unleaded_updated": "2026-12-10T15:06:11.000Z",
       "diesel_updated": "2026-12-09T15:28:35.000Z",
       "unleaded_week": 152.9,
       "diesel_week": 187.9
