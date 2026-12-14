@@ -1,9 +1,9 @@
 {
   "nationalAvg": {
     "unleaded": 150.0,
-    "diesel": 183.5
+    "diesel": 183.4
   },
-  "lastUpdated": "2026-12-14T07:33:06.795556+00:00",
+  "lastUpdated": "2026-12-14T08:03:35.545933+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -3195,8 +3195,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-07T07:39:05.000Z",
       "diesel_updated": "2026-12-07T07:39:05.000Z",
-      "unleaded_week": 152.9,
-      "diesel_week": 185.9
+      "unleaded_week": 149.9,
+      "diesel_week": 181.9
     },
     {
       "hours": {
@@ -3979,7 +3979,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-07T07:44:42.000Z",
       "diesel_updated": "2026-12-01T08:18:28.000Z",
-      "unleaded_week": 146.9,
+      "unleaded_week": 144.7,
       "diesel_week": 176.9
     },
     {
@@ -4819,8 +4819,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-07T07:42:18.000Z",
       "diesel_updated": "2026-12-07T07:42:18.000Z",
-      "unleaded_week": 151.9,
-      "diesel_week": 181.9
+      "unleaded_week": 148.9,
+      "diesel_week": 179.9
     },
     {
       "hours": {
