@@ -3,7 +3,7 @@
     "unleaded": 148.3,
     "diesel": 181.1
   },
-  "lastUpdated": "2026-12-18T11:34:35.483618+00:00",
+  "lastUpdated": "2026-12-18T12:04:03.825223+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -395,8 +395,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-15T19:05:08.000Z",
       "diesel_updated": "2026-12-15T19:05:08.000Z",
-      "unleaded_week": 148.9,
-      "diesel_week": 178.9
+      "unleaded_week": 147.9,
+      "diesel_week": 177.9
     },
     {
       "hours": {
@@ -899,8 +899,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-12T11:22:00.000Z",
       "diesel_updated": "2026-12-11T13:23:00.000Z",
-      "unleaded_week": 149.9,
-      "diesel_week": 183.9
+      "unleaded_week": 147.9,
+      "diesel_week": 182.9
     },
     {
       "hours": {
@@ -1963,7 +1963,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-12T11:36:00.000Z",
       "diesel_updated": "2026-12-12T11:36:00.000Z",
-      "unleaded_week": 149.9,
+      "unleaded_week": 147.9,
       "diesel_week": 182.9
     },
     {
@@ -2523,7 +2523,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-12T11:35:00.000Z",
       "diesel_updated": "2026-12-12T11:35:00.000Z",
-      "unleaded_week": 153.9,
+      "unleaded_week": 151.9,
       "diesel_week": 189.9
     },
     {
@@ -2691,8 +2691,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-12T11:34:00.000Z",
       "diesel_updated": "2026-12-16T11:00:00.000Z",
-      "unleaded_week": 149.9,
-      "diesel_week": 181.9
+      "unleaded_week": null,
+      "diesel_week": null
     },
     {
       "hours": {
@@ -4651,8 +4651,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-16T12:51:41.000Z",
       "diesel_updated": "2026-12-11T11:37:05.000Z",
-      "unleaded_week": 147.7,
-      "diesel_week": 177.7
+      "unleaded_week": 144.7,
+      "diesel_week": 174.7
     },
     {
       "hours": {
@@ -5379,8 +5379,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-16T12:52:39.000Z",
       "diesel_updated": "2026-12-13T10:01:51.000Z",
-      "unleaded_week": 147.7,
-      "diesel_week": 178.7
+      "unleaded_week": 146.7,
+      "diesel_week": 177.7
     },
     {
       "hours": {
@@ -8291,8 +8291,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-13T16:17:00.000Z",
       "diesel_updated": "2026-12-15T13:46:00.000Z",
-      "unleaded_week": 152.9,
-      "diesel_week": 185.9
+      "unleaded_week": 148.9,
+      "diesel_week": 184.9
     },
     {
       "name": "TEXACO ",
