@@ -3,8 +3,8 @@
     "unleaded": 148.0,
     "diesel": 180.6
   },
-  "lastUpdated": "2026-12-20T20:32:46.512454+00:00",
-  "stationCount": 148,
+  "lastUpdated": "2026-12-20T21:02:12.711232+00:00",
+  "stationCount": 149,
   "stations": [
     {
       "hours": {
@@ -614,11 +614,11 @@
       "is_supermarket": true,
       "is_motorway": false,
       "unleaded": 142.7,
-      "diesel": 177.7,
-      "updated": "2026-12-14T22:51:27.000Z",
+      "diesel": 176.7,
+      "updated": "2026-12-20T20:56:12.000Z",
       "cached": false,
       "unleaded_updated": "2026-12-14T22:51:27.000Z",
-      "diesel_updated": "2026-12-14T22:51:27.000Z",
+      "diesel_updated": "2026-12-20T20:56:12.000Z",
       "unleaded_week": 142.9,
       "diesel_week": 178.9
     },
@@ -8292,6 +8292,23 @@
       "unleaded_updated": "2026-12-13T16:17:00.000Z",
       "diesel_updated": "2026-12-15T13:46:00.000Z",
       "unleaded_week": 147.9,
+      "diesel_week": 184.9
+    },
+    {
+      "name": "TEXACO ",
+      "brand": "TEXACO",
+      "address": "Park Road, Ruthin, Denbighshire",
+      "postcode": "LL15 1NB",
+      "lat": 53.1135285,
+      "lng": -3.3177116,
+      "distance": 12.9,
+      "is_supermarket": false,
+      "is_motorway": false,
+      "unleaded": 149.9,
+      "diesel": 184.9,
+      "updated": "2026-12-20T10:18:32+00:00",
+      "cached": false,
+      "unleaded_week": 149.9,
       "diesel_week": 184.9
     }
   ]
