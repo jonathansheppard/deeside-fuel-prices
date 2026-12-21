@@ -3,8 +3,8 @@
     "unleaded": 147.8,
     "diesel": 180.2
   },
-  "lastUpdated": "2026-12-21T21:02:33.995270+00:00",
-  "stationCount": 149,
+  "lastUpdated": "2026-12-21T21:32:48.971551+00:00",
+  "stationCount": 148,
   "stations": [
     {
       "hours": {
@@ -3027,8 +3027,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-16T20:59:09.000Z",
       "diesel_updated": "2026-12-16T20:59:09.000Z",
-      "unleaded_week": 148.9,
-      "diesel_week": 183.9
+      "unleaded_week": 147.9,
+      "diesel_week": 181.9
     },
     {
       "hours": {
@@ -3083,8 +3083,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-14T20:54:05.000Z",
       "diesel_updated": "2026-12-14T20:54:05.000Z",
-      "unleaded_week": 153.9,
-      "diesel_week": 192.9
+      "unleaded_week": 152.9,
+      "diesel_week": 189.9
     },
     {
       "hours": {
@@ -3139,8 +3139,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-14T20:50:17.000Z",
       "diesel_updated": "2026-12-16T20:57:58.000Z",
-      "unleaded_week": 149.9,
-      "diesel_week": 185.9
+      "unleaded_week": 147.9,
+      "diesel_week": 184.9
     },
     {
       "hours": {
@@ -3531,7 +3531,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-16T21:13:55.000Z",
       "diesel_updated": "2026-12-16T21:13:55.000Z",
-      "unleaded_week": 146.9,
+      "unleaded_week": 144.9,
       "diesel_week": 184.9
     },
     {
@@ -3643,7 +3643,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-14T21:02:27.000Z",
       "diesel_updated": "2026-12-16T21:10:40.000Z",
-      "unleaded_week": 148.9,
+      "unleaded_week": 147.9,
       "diesel_week": 184.9
     },
     {
@@ -3699,8 +3699,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-16T21:06:23.000Z",
       "diesel_updated": "2026-12-16T21:06:23.000Z",
-      "unleaded_week": 146.9,
-      "diesel_week": 183.9
+      "unleaded_week": 145.9,
+      "diesel_week": 182.9
     },
     {
       "hours": {
@@ -3755,8 +3755,8 @@
       "cached": false,
       "unleaded_updated": "2026-12-16T21:10:38.000Z",
       "diesel_updated": "2026-12-14T21:02:23.000Z",
-      "unleaded_week": 153.9,
-      "diesel_week": 191.9
+      "unleaded_week": 152.9,
+      "diesel_week": 189.9
     },
     {
       "hours": {
@@ -4203,7 +4203,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-14T20:59:48.000Z",
       "diesel_updated": "2026-12-08T16:48:27.000Z",
-      "unleaded_week": 146.9,
+      "unleaded_week": 145.9,
       "diesel_week": 179.9
     },
     {
@@ -4763,7 +4763,7 @@
       "cached": false,
       "unleaded_updated": "2026-12-16T21:18:56.000Z",
       "diesel_updated": "2026-12-11T21:14:25.000Z",
-      "unleaded_week": 148.9,
+      "unleaded_week": 146.9,
       "diesel_week": 179.9
     },
     {
@@ -8292,23 +8292,6 @@
       "unleaded_updated": "2026-12-13T16:17:00.000Z",
       "diesel_updated": "2026-12-15T13:46:00.000Z",
       "unleaded_week": 147.9,
-      "diesel_week": 184.9
-    },
-    {
-      "name": "TEXACO ",
-      "brand": "TEXACO",
-      "address": "Park Road, Ruthin, Denbighshire",
-      "postcode": "LL15 1NB",
-      "lat": 53.1135285,
-      "lng": -3.3177116,
-      "distance": 12.9,
-      "is_supermarket": false,
-      "is_motorway": false,
-      "unleaded": 149.9,
-      "diesel": 184.9,
-      "updated": "2026-12-20T10:18:32+00:00",
-      "cached": false,
-      "unleaded_week": 149.9,
       "diesel_week": 184.9
     }
   ]
