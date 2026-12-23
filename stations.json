@@ -3,7 +3,7 @@
     "unleaded": 147.7,
     "diesel": 179.7
   },
-  "lastUpdated": "2026-12-23T22:02:49.163219+00:00",
+  "lastUpdated": "2026-12-23T22:31:41.577352+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -557,12 +557,12 @@
       "distance": 14.0,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 143.9,
-      "diesel": 176.9,
-      "updated": "2026-12-23T08:42:47.000Z",
+      "unleaded": 147.9,
+      "diesel": 179.9,
+      "updated": "2026-12-23T22:20:47.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-23T08:42:47.000Z",
-      "diesel_updated": "2026-12-23T08:42:41.000Z",
+      "unleaded_updated": "2026-12-23T22:20:47.000Z",
+      "diesel_updated": "2026-12-23T22:20:40.000Z",
       "unleaded_week": 144.9,
       "diesel_week": 177.9
     },
@@ -732,7 +732,7 @@
       "unleaded_updated": "2026-12-19T21:50:03.000Z",
       "diesel_updated": "2026-12-19T21:50:03.000Z",
       "unleaded_week": 146.9,
-      "diesel_week": 181.9
+      "diesel_week": 179.9
     },
     {
       "hours": {
@@ -1789,12 +1789,12 @@
       "distance": 17.6,
       "is_supermarket": false,
       "is_motorway": false,
-      "unleaded": 139.9,
-      "diesel": 169.9,
-      "updated": "2026-12-23T06:07:05.000Z",
+      "unleaded": 143.9,
+      "diesel": 172.9,
+      "updated": "2026-12-23T22:23:29.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-23T06:07:01.000Z",
-      "diesel_updated": "2026-12-23T06:07:05.000Z",
+      "unleaded_updated": "2026-12-23T22:23:26.000Z",
+      "diesel_updated": "2026-12-23T22:23:29.000Z",
       "unleaded_week": 139.9,
       "diesel_week": 169.9
     },
