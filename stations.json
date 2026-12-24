@@ -1,9 +1,9 @@
 {
   "nationalAvg": {
-    "unleaded": 147.6,
-    "diesel": 179.2
+    "unleaded": 147.7,
+    "diesel": 179.5
   },
-  "lastUpdated": "2026-12-24T07:33:48.745778+00:00",
+  "lastUpdated": "2026-12-24T08:03:39.470765+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -1397,12 +1397,12 @@
       "distance": 7.4,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 159.9,
-      "diesel": 140.9,
-      "updated": "2026-11-19T05:33:04.000Z",
+      "unleaded": 144.9,
+      "diesel": 177.9,
+      "updated": "2026-12-17T05:35:39.000Z",
       "cached": false,
-      "unleaded_updated": "2026-11-19T05:33:04.000Z",
-      "diesel_updated": "2026-03-03T22:28:05.000Z",
+      "unleaded_updated": "2026-12-17T05:35:39.000Z",
+      "diesel_updated": "2026-12-17T05:35:39.000Z",
       "unleaded_week": 144.9,
       "diesel_week": 181.9
     },
@@ -7277,12 +7277,12 @@
       "distance": 12.8,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 139.9,
-      "diesel": 158.9,
-      "updated": "2026-03-13T21:52:33.000Z",
+      "unleaded": 146.9,
+      "diesel": 175.9,
+      "updated": "2026-12-24T05:48:17.000Z",
       "cached": false,
-      "unleaded_updated": "2026-03-13T21:52:33.000Z",
-      "diesel_updated": "2026-03-13T21:52:33.000Z",
+      "unleaded_updated": "2026-12-24T05:48:17.000Z",
+      "diesel_updated": "2026-12-24T05:48:17.000Z",
       "unleaded_week": 146.9,
       "diesel_week": 178.9
     },
@@ -8061,12 +8061,12 @@
       "distance": 9.3,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 132.9,
-      "diesel": 154.9,
-      "updated": "2026-03-12T22:03:22.000Z",
+      "unleaded": 144.9,
+      "diesel": 173.9,
+      "updated": "2026-12-19T05:46:33.000Z",
       "cached": false,
-      "unleaded_updated": "2026-03-03T22:04:01.000Z",
-      "diesel_updated": "2026-03-12T22:03:22.000Z",
+      "unleaded_updated": "2026-12-19T05:46:33.000Z",
+      "diesel_updated": "2026-12-19T05:46:33.000Z",
       "unleaded_week": 143.9,
       "diesel_week": 175.9
     },
