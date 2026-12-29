@@ -1,9 +1,9 @@
 {
   "nationalAvg": {
     "unleaded": 147.5,
-    "diesel": 179.3
+    "diesel": 179.2
   },
-  "lastUpdated": "2026-12-29T10:06:24.464475+00:00",
+  "lastUpdated": "2026-12-29T10:32:44.887285+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -2916,7 +2916,7 @@
       "unleaded_updated": "2026-12-28T10:54:45.000Z",
       "diesel_updated": "2026-12-28T10:54:45.000Z",
       "unleaded_week": 143.9,
-      "diesel_week": 173.9
+      "diesel_week": 171.9
     },
     {
       "hours": {
