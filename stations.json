@@ -3,7 +3,7 @@
     "unleaded": 147.4,
     "diesel": 178.9
   },
-  "lastUpdated": "2026-12-30T12:33:12.206674+00:00",
+  "lastUpdated": "2026-12-30T13:03:23.273985+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -5766,11 +5766,11 @@
       "is_supermarket": false,
       "is_motorway": false,
       "unleaded": 146.9,
-      "diesel": 179.9,
-      "updated": "2026-12-23T12:21:34.000Z",
+      "diesel": 178.9,
+      "updated": "2026-12-30T12:35:36.000Z",
       "cached": false,
       "unleaded_updated": "2026-12-21T13:49:03.000Z",
-      "diesel_updated": "2026-12-23T12:21:34.000Z",
+      "diesel_updated": "2026-12-30T12:35:36.000Z",
       "unleaded_week": 146.9,
       "diesel_week": 179.9
     },
@@ -5996,7 +5996,7 @@
       "unleaded_updated": "2026-12-14T14:50:27.000Z",
       "diesel_updated": "2026-12-23T13:00:11.000Z",
       "unleaded_week": 143.9,
-      "diesel_week": 179.9
+      "diesel_week": 175.9
     },
     {
       "hours": {
@@ -6829,11 +6829,11 @@
       "distance": 17.9,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 162.9,
+      "unleaded": 142.9,
       "diesel": 175.9,
-      "updated": "2026-12-30T12:30:09.000Z",
+      "updated": "2026-12-30T12:31:17.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-30T12:29:20.000Z",
+      "unleaded_updated": "2026-12-30T12:31:17.000Z",
       "diesel_updated": "2026-12-30T12:30:09.000Z",
       "unleaded_week": 142.9,
       "diesel_week": 176.9
@@ -6885,12 +6885,12 @@
       "distance": 16.1,
       "is_supermarket": true,
       "is_motorway": false,
-      "unleaded": 143.9,
+      "unleaded": 142.9,
       "diesel": 174.9,
-      "updated": "2026-12-30T12:25:42.000Z",
+      "updated": "2026-12-30T12:37:01.000Z",
       "cached": false,
-      "unleaded_updated": "2026-12-30T12:25:42.000Z",
-      "diesel_updated": "2026-12-30T12:25:42.000Z",
+      "unleaded_updated": "2026-12-30T12:35:54.000Z",
+      "diesel_updated": "2026-12-30T12:37:01.000Z",
       "unleaded_week": 142.9,
       "diesel_week": 176.9
     },
