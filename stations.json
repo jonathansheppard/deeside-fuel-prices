@@ -3,7 +3,7 @@
     "unleaded": 147.1,
     "diesel": 178.3
   },
-  "lastUpdated": "2027-01-02T12:33:27.278396+00:00",
+  "lastUpdated": "2027-01-02T13:03:07.325032+00:00",
   "stationCount": 149,
   "stations": [
     {
@@ -1964,7 +1964,7 @@
       "unleaded_updated": "2026-12-23T11:59:00.000Z",
       "diesel_updated": "2026-12-26T12:01:00.000Z",
       "unleaded_week": 144.9,
-      "diesel_week": 180.9
+      "diesel_week": 179.9
     },
     {
       "hours": {
@@ -7732,7 +7732,7 @@
       "unleaded_updated": "2026-12-13T17:34:00.000Z",
       "diesel_updated": "2026-12-26T12:23:00.000Z",
       "unleaded_week": 147.9,
-      "diesel_week": 181.9
+      "diesel_week": 180.9
     },
     {
       "hours": {
